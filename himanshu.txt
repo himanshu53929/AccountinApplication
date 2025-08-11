@@ -1,0 +1,11 @@
+Accouting report
+=========================
+Proit and Loss 
+Income rs.0
+Expense rs.0
+Net: Profit0
+Balance Sheet:
+Asset: 137500
+Liability: 6.67939e+06
+Net Worth: Rs. -6.54189e+06
+
